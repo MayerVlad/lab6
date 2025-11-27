@@ -1,0 +1,3 @@
+﻿  lab66.cpp
+C:\Users\Сергей\Desktop\lab66\lab66.cpp(223,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  lab66.vcxproj -> C:\Users\Сергей\Desktop\lab66\x64\Debug\lab66.exe
